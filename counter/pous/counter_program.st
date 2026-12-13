@@ -8,5 +8,5 @@ VAR RETAIN
 END_VAR
 
 counter := counter + 2;
-kept := kept + 1;
+kept := kept + 2;
 END_PROGRAM
