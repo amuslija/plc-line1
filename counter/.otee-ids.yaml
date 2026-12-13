@@ -1,0 +1,8 @@
+config.config: b34ac3ac-89d3-4bba-b4f4-80501e2cfd99
+config.config.resource.resource1: d173d5c1-5619-4d33-8e0d-d40f153d6f0e
+config.config.resource.resource1.task.task0: 61079d5a-056a-47eb-82b9-6c63518f45b1
+config.config.resource.resource1.task.task0.program.main: d2dc607e-291a-4099-ad02-de54b7177621
+pou.counter_program: 06e32360-9f40-4063-b46a-48a94771c584
+pou.counter_program.counter: UUID_4d1fbb91-363e-46b6-9fb7-86407ee9f3ba
+pou.counter_program.kept: UUID_e572208a-a832-411c-b9db-06d14518c491
+pou.counter_program.setpoint: UUID_e226b7c1-e08d-4c40-a0a8-75832d5bbdb2

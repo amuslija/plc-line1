@@ -1,0 +1,11 @@
+image: edge/runtime:1.17.0
+runtimes:
+  - name: ad-oo-rt-1
+    device: ad-oo-271126-1307
+    labels:
+      demo: counter
+  - name: ad-oo-rt-2
+    device: ad-oo-271126-1307
+    labels:
+      demo: counter
+startValues: UseCurrent
