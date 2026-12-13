@@ -7,6 +7,6 @@ VAR RETAIN
     kept: DINT;
 END_VAR
 
-counter := counter + 3;
+counter := counter + 4;
 kept := kept + 2;
 END_PROGRAM
