@@ -1,0 +1,101 @@
+globalId: 90d9fb03-07df-4392-a4c4-b48a7cdd3887
+name: ethernet-ip
+configs:
+- IEC_Channel: 0
+  name: ethernet-ip_0
+  clients:
+  - name: client_4be5
+    IEC_Channel: 0
+    target_ip: '2222'
+    connections:
+    - name: conn_mixed_read
+      IEC_Channel: 0
+      type: Class3
+      write_on_change: false
+      target_symbols: []
+      originator_symbols: []
+      config:
+        connection_instance: 1
+        transport_type: Cyclic
+        timeout_multiplier: 2
+        module_config_instance: 1
+        module_config_data: ''
+        module_config_data_size: 0
+        target_connection_point: 100
+        target_run_program_header: false
+        target_data_size: 8
+        target_data_rate: 1000
+        target_inhibit_interval: 0
+        target_connection_type: PointToPoint
+        target_variable_consumer: false
+        target_priority: ScheduledPriority
+        originator_connection_point: 101
+        originator_run_program_header: true
+        originator_data_size: 0
+        originator_data_rate: 1000
+        originator_inhibit_interval: 0
+        originator_connection_type: PointToPoint
+        originator_variable_producer: false
+        originator_priority: ScheduledPriority
+      class3_config:
+        connection_instance: 1
+        timeout_multiplier: 2
+        data_rate: 1000
+        priority: ScheduledPriority
+        target_data_size: 8
+        originator_data_size: 0
+        requests:
+        - kind: Tag
+          name: DataTableDINT
+          service: 76
+          direction: INPUT
+          request_data_size: 0
+          response_size: 4
+          IEC_Channel: 0
+          symbols:
+          - IEC_Channel: 0
+            name: symbol_3dad
+            address: '%MB0.0.0.0.0'
+            size: BYTE
+            byteIndex: 0
+            direction: INPUT
+          - IEC_Channel: 1
+            name: symbol_f409
+            address: '%MB0.0.0.0.1'
+            size: BYTE
+            byteIndex: 1
+            direction: INPUT
+          tag_name: DataTableDINT
+          num_of_elements: 1
+          type_of_elements: DINT
+          write_on_change: false
+        - kind: Object
+          name: Identity vendor ID
+          service: 14
+          direction: INPUT
+          request_data_size: 0
+          response_size: 4
+          IEC_Channel: 1
+          symbols:
+          - IEC_Channel: 0
+            name: symbol_9100
+            address: '%MB0.0.0.1.0'
+            size: BYTE
+            byteIndex: 0
+            direction: INPUT
+          - IEC_Channel: 1
+            name: symbol_20a5
+            address: '%MB0.0.0.1.1'
+            size: BYTE
+            byteIndex: 1
+            direction: INPUT
+          - IEC_Channel: 2
+            name: symbol_47eb
+            address: '%MB0.0.0.1.2'
+            size: BYTE
+            byteIndex: 2
+            direction: INPUT
+          class: 1
+          instance: 1
+          attribute: 1
+          member: 4294967295

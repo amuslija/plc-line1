@@ -1,0 +1,5 @@
+config.config: c9ebbf03-4162-4333-b621-01b1a28598df
+pou.program0: UUID_88d04ba3-f8dd-49d1-b775-5c0f16323026
+pou.program0.LocalVar0: UUID_80aee4d0-824a-4110-aec4-6cb33afa84f0
+pou.program0.LocalVar1: UUID_d52e2aec-772b-4ea1-9668-4347c8d88d95
+pou.program0.local_9668: UUID_82448a03-cfa0-4511-8cb6-2ed59f0473e8
